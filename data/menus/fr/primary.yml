@@ -1,79 +1,6 @@
 ---
 title: Menu principal
 items:
-- title: Actualités
-  slug: actualites
-  target: "/actualites/"
-  kind: page
-  new_tab: false
-  children: []
-  descendants_targets: []
-  path: "/posts"
-  file: content/fr/posts/_index.html
-- title: Sujets
-  slug: sujets
-  target: "/projets/"
-  kind: page
-  new_tab: false
-  children: []
-  descendants_targets: []
-  path: "/projects"
-  file: content/fr/projects/_index.html
-- title: Offres d'emploi
-  slug: offres-d-emploi
-  target: "/offres-d-emploi/"
-  kind: page
-  new_tab: false
-  children: []
-  descendants_targets: []
-  path: "/jobs"
-  file: content/fr/jobs/_index.html
-- title: Personnes
-  slug: personnes
-  target: "/personnes/"
-  kind: page
-  new_tab: false
-  children: []
-  descendants_targets: []
-  path: "/persons"
-  file: content/fr/persons/_index.html
-- title: Organisations
-  slug: organisations
-  target: "/organisations/"
-  kind: page
-  new_tab: false
-  children: []
-  descendants_targets: []
-  path: "/organizations"
-  file: content/fr/organizations/_index.html
-- title: Fichiers
-  slug: fichiers
-  target: "/fichiers/"
-  kind: page
-  new_tab: false
-  children: []
-  descendants_targets: []
-  path: "/files"
-  file: content/fr/files/_index.html
-- title: Notre offre
-  slug: notre-offre
-  target: "/notre-offre/"
-  kind: page
-  new_tab: false
-  children:
-  - title: Études et enquêtes de terrain
-    slug: etudes-et-enquetes-de-terrain
-    target: "/notre-offre/etudes-et-enquetes-de-terrain/"
-    kind: page
-    new_tab: false
-    children: []
-    descendants_targets: []
-    path: "/pages/notre-offre/etudes-et-enquetes-de-terrain"
-    file: content/fr/pages/notre-offre/etudes-et-enquetes-de-terrain/_index.html
-  descendants_targets:
-  - "/notre-offre/etudes-et-enquetes-de-terrain/"
-  path: "/pages/notre-offre"
-  file: content/fr/pages/notre-offre/_index.html
 - title: L'agence
   slug: l-agence
   target: "/lagence/"
@@ -83,4 +10,31 @@ items:
   descendants_targets: []
   path: "/pages/lagence"
   file: content/fr/pages/lagence/_index.html
+- title: Contact
+  slug: contact
+  target: "/contact/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/pages/contact"
+  file: content/fr/pages/contact/_index.html
+- title: Nos sujets
+  slug: nos-sujets
+  target: "/projets/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/projects"
+  file: content/fr/projects/_index.html
+- title: Notre offre
+  slug: notre-offre
+  target: "/notre-offre/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/pages/notre-offre"
+  file: content/fr/pages/notre-offre/_index.html
 
