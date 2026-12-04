@@ -74,4 +74,13 @@ items:
   - "/notre-offre/etudes-et-enquetes-de-terrain/"
   path: "/pages/notre-offre"
   file: content/fr/pages/notre-offre/_index.html
+- title: L'agence
+  slug: l-agence
+  target: "/lagence/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/pages/lagence"
+  file: content/fr/pages/lagence/_index.html
 
