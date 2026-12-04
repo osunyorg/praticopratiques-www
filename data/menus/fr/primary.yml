@@ -10,24 +10,6 @@ items:
   descendants_targets: []
   path: "/pages/lagence"
   file: content/fr/pages/lagence/_index.html
-- title: Contact
-  slug: contact
-  target: "/contact/"
-  kind: page
-  new_tab: false
-  children: []
-  descendants_targets: []
-  path: "/pages/contact"
-  file: content/fr/pages/contact/_index.html
-- title: Nos sujets
-  slug: nos-sujets
-  target: "/projets/"
-  kind: page
-  new_tab: false
-  children: []
-  descendants_targets: []
-  path: "/projects"
-  file: content/fr/projects/_index.html
 - title: Notre offre
   slug: notre-offre
   target: "/notre-offre/"
@@ -37,4 +19,22 @@ items:
   descendants_targets: []
   path: "/pages/notre-offre"
   file: content/fr/pages/notre-offre/_index.html
+- title: Nos sujets
+  slug: nos-sujets
+  target: "/projets/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/projects"
+  file: content/fr/projects/_index.html
+- title: Contact
+  slug: contact
+  target: "/contact/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/pages/contact"
+  file: content/fr/pages/contact/_index.html
 
