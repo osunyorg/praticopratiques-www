@@ -55,4 +55,23 @@ items:
   descendants_targets: []
   path: "/files"
   file: content/fr/files/_index.html
+- title: Notre offre
+  slug: notre-offre
+  target: "/notre-offre/"
+  kind: page
+  new_tab: false
+  children:
+  - title: Études et enquêtes de terrain
+    slug: etudes-et-enquetes-de-terrain
+    target: "/notre-offre/etudes-et-enquetes-de-terrain/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/notre-offre/etudes-et-enquetes-de-terrain"
+    file: content/fr/pages/notre-offre/etudes-et-enquetes-de-terrain/_index.html
+  descendants_targets:
+  - "/notre-offre/etudes-et-enquetes-de-terrain/"
+  path: "/pages/notre-offre"
+  file: content/fr/pages/notre-offre/_index.html
 
