@@ -10,8 +10,8 @@ items:
   descendants_targets: []
   path: "/posts"
   file: content/fr/posts/_index.html
-- title: Projets
-  slug: projets
+- title: Sujets
+  slug: sujets
   target: "/projets/"
   kind: page
   new_tab: false

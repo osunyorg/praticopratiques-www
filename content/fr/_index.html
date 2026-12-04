@@ -9,7 +9,7 @@ breadcrumb_title: >-
 url: "/"
 slug: ""
 date: 2026-07-03T11:56:24+02:00
-lastmod: 2026-12-04T15:40:39+01:00
+lastmod: 2026-12-04T15:50:48+01:00
 meta:
   hugo:
     permalink: "/"
@@ -18,7 +18,7 @@ meta:
     slug: ""
   dates:
     created_at: 2026-07-03T11:56:24+02:00
-    updated_at: 2026-12-04T15:40:39+01:00
+    updated_at: 2026-12-04T15:50:48+01:00
     published_at: 2026-07-03T11:56:24+02:00
 search:
   id: "3b35a0fb-8c0a-409f-9621-db2e20d65954"
@@ -31,7 +31,7 @@ search:
   summary: >-
     <p>Nous développons avec les organismes publics et les entreprises des projets liés notamment à la transition écologique, aux thématiques sociales et de santé, à l'espace public, à l'éducation... Nos méthodes mettent les usagers au coeur des projets, pour créer des services fins, pratiques et cohérents.</p>
   body: >-
-    <p>Une agence de design qui conçoit des solutions concrètes pour des projets tournés vers l’intérêt général, pour et avec l’administration publique.  <br>Nous réunissons des expertises en design d'objet, design de service, sociologie et graphisme.</p>  <p>En savoir plus</p>  <p> Nos sujets </p>  <p>Tous les sujets</p>  <p>Déchets</p>  <p>Aller-vers et accès aux droits</p>  <p>Rénovation énergétique</p>  <p>Engagement citoyen</p>  <p>Mobilité</p>  <p>Aménagement</p>  <p>Changement et transition écologique</p>  <p>Sujets inattendus</p>
+    <p>Une agence de design qui conçoit des solutions concrètes pour des projets tournés vers l’intérêt général, pour et avec l’administration publique.  <br>Nous réunissons des expertises en design d'objet, design de service, sociologie et graphisme.</p>  <p>En savoir plus</p>  <p> Nos sujets </p>  <p> Notre offre  <br>Pratico-Pratiques accompagne la conception des politiques publiques et le développement de lieux et services tournés vers l'intérêt général.</p>
 
 breadcrumbs:
   - title: >-
@@ -125,7 +125,7 @@ contents:
 
 
   - kind: block
-    template: links
+    template: categories
     title: >-
       Nos sujets
     slug: >-
@@ -133,6 +133,7 @@ contents:
     ranks:
       base: 2
       self: 2
+      children: 3
     top:
       active: true
       title: 
@@ -141,75 +142,101 @@ contents:
         heading: 2
 
     data:
+      layout: grid
 
+      options:
+        count: false
+        image: false
+        summary: false
+
+      category_kind: projects
+      taxonomy_id: 
+      categories:
+        - permalink: ""
+          path: "/projects_categories/mobilite"
+          slug: "mobilite"
+          file: "content/fr/projects_categories/mobilite/_index.html"
+          name: "Mobilité"
+          count: 1
+        - permalink: ""
+          path: "/projects_categories/dechets"
+          slug: "dechets"
+          file: "content/fr/projects_categories/dechets/_index.html"
+          name: "Déchets"
+          count: 1
+        - permalink: ""
+          path: "/projects_categories/aller-vers-et-acces-aux-droits"
+          slug: "aller-vers-et-acces-aux-droits"
+          file: "content/fr/projects_categories/aller-vers-et-acces-aux-droits/_index.html"
+          name: "Aller-vers et accès aux droits"
+          count: 1
+
+
+  - kind: block
+    template: projects
+
+
+    ranks:
+      base: 2
+      children: 2
+    top:
+      active: false
+
+    data:
+      mode: all
+      all: true
       layout: grid
       options:
-        icons: false
+        categories: true
+        image: true
+        subtitle: false
+        summary: false
+        year: false
 
-      links:
-        - 
-          title: >-
-            Tous les sujets
+      projects:
+        - permalink: "/projets/2026-tester-pour-changer/"
+          path: "/projects/2026/tester-pour-changer"
+          slug: "tester-pour-changer"
+          file: "content/fr/projects/2026/tester-pour-changer.html"
+          name: >-
+            Tester pour changer !
+        - permalink: "/projets/2026-comment-tisser-de-nouvelles-relations-avec-les-habitants-citoyens-usagers/"
+          path: "/projects/2026/comment-tisser-de-nouvelles-relations-avec-les-habitants-citoyens-usagers"
+          slug: "comment-tisser-de-nouvelles-relations-avec-les-habitants-citoyens-usagers"
+          file: "content/fr/projects/2026/comment-tisser-de-nouvelles-relations-avec-les-habitants-citoyens-usagers.html"
+          name: >-
+            Comment tisser de nouvelles relations avec les habitants-citoyens-usagers ?
+        - permalink: "/projets/2026-pour-une-gestion-des-dechets-ancree-dans-le-quotidien/"
+          path: "/projects/2026/pour-une-gestion-des-dechets-ancree-dans-le-quotidien"
+          slug: "pour-une-gestion-des-dechets-ancree-dans-le-quotidien"
+          file: "content/fr/projects/2026/pour-une-gestion-des-dechets-ancree-dans-le-quotidien.html"
+          name: >-
+            Pour une gestion des déchets ancrée dans le quotidien
 
+      quantity: 3
 
-          external: false
-
-        - 
-          title: >-
-            Déchets
-
-
-          external: false
-
-        - 
-          title: >-
-            Aller-vers et accès aux droits
-
-
-          external: false
-
-        - 
-          title: >-
-            Rénovation énergétique
-
-
-          external: false
-
-        - 
-          title: >-
-            Engagement citoyen
-
-
-          external: false
-
-        - 
-          title: >-
-            Mobilité
-
-
-          external: false
-
-        - 
-          title: >-
-            Aménagement
-
-
-          external: false
-
-        - 
-          title: >-
-            Changement et transition écologique
-
-
-          external: false
-
-        - 
-          title: >-
-            Sujets inattendus
-
-
-          external: false
-
+  - kind: block
+    template: call_to_action
+    title: >-
+      Notre offre
+    slug: >-
+      notre-offre
+    ranks:
+      base: 2
+      self: 2
+    top:
+      active: true
+      title: 
+        value: >-
+          Notre offre
+        heading: 2
+      description: >-
+        <p>Pratico-Pratiques accompagne la conception des politiques publiques et le développement de lieux et services tournés vers l'intérêt général.</p>
+    data:
+      layout: no_background
+      text: >-
+        <p>Pratico-Pratiques accompagne la conception des politiques publiques et le développement de lieux et services tournés vers l'intérêt général.</p>
+      buttons:
 
 
 
